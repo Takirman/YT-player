@@ -1,0 +1,24 @@
+body {
+    background: linear-gradient(0deg, #7b2ff7, #d16ba5, #ff4fa3);
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+button {
+    background-color: transparent;
+    border: 2px, solid;
+}
+
+.input {
+    border: 2px, solid;
+}
+
+.search {
+    padding: 20px;
+    border-bottom: 2px solid black;
+}
+
+.player {
+    padding: 20px;
+    border-bottom: 2px solid black;
+}
